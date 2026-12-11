@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-11",
+  "detected_at": "2026-12-11T14:37:40.640157",
+  "signal_count": 1,
+  "signals": [
+    {
+      "type": "news_cluster",
+      "severity": "low",
+      "message": "'금리' 관련 뉴스 2건 집중",
+      "data": {
+        "category": "금리",
+        "count": 2,
+        "sample_titles": [
+          "中, 내년 내수·고용 최우선…금리 인하·부동산 공급 억제 - 연합뉴스TV",
+          "한은 기준금리 3.25%로 인상…부동산 시장 향방은 - 한국공공정책신문"
+        ]
+      }
+    }
+  ]
+}
